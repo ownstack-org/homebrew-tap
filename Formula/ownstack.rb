@@ -1,5 +1,5 @@
 class Ownstack < Formula
-  desc "Heroku-style ergonomics on infrastructure you own (OwnStack control-plane CLI)"
+  desc "Heroku-style ergonomics on infrastructure you own (Ownstack control-plane CLI)"
   homepage "https://ownstack.org"
   version "2026.11.27.1"
 
