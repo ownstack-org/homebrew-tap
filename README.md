@@ -1,6 +1,6 @@
-# OwnStack Homebrew tap
+# Ownstack Homebrew tap
 
-Install the [OwnStack](https://ownstack.org) CLI via Homebrew (macOS / Linux):
+Install the [Ownstack](https://ownstack.org) CLI via Homebrew (macOS / Linux):
 
 ```sh
 brew install ownstack-org/tap/ownstack
