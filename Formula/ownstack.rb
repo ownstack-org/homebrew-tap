@@ -1,29 +1,29 @@
 class Ownstack < Formula
   desc "Heroku-style ergonomics on infrastructure you own (OwnStack control-plane CLI)"
   homepage "https://ownstack.org"
-  version "2026.12.26.2"
+  version "2026.12.27.1"
 
   depends_on "yq"
 
   on_macos do
     on_arm do
-      url "https://ownstack-cli-releases.s3.us-west-2.amazonaws.com/ownstack-cli-go-darwin-arm64-2026.12.26.2.tar.gz"
-      sha256 "76fe6910df1015d2d8821818afc2eeaf912658a9d218a5c5e9aa6e0b340e0d74"
+      url "https://ownstack-cli-releases.s3.us-west-2.amazonaws.com/ownstack-cli-go-darwin-arm64-2026.12.27.1.tar.gz"
+      sha256 "8a8d6d93ceb5bf6ae3068dccafbf3f24cf0f46c6e40b011d6907eb8e997007bb"
     end
     on_intel do
-      url "https://ownstack-cli-releases.s3.us-west-2.amazonaws.com/ownstack-cli-go-darwin-amd64-2026.12.26.2.tar.gz"
-      sha256 "a6ed4eba66931eb654c4db812a292b18d1df2851ad6766945a85af29d68dc7a0"
+      url "https://ownstack-cli-releases.s3.us-west-2.amazonaws.com/ownstack-cli-go-darwin-amd64-2026.12.27.1.tar.gz"
+      sha256 "3733badf25aacbf3cfc1b7b38e358a88559189278609bf4e3422cd5e31eaf7d1"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://ownstack-cli-releases.s3.us-west-2.amazonaws.com/ownstack-cli-go-linux-arm64-2026.12.26.2.tar.gz"
-      sha256 "3cbd3ea98d9202017cf2ea9bcaec34bf2cd425988485f48e6e630ceb22516ac0"
+      url "https://ownstack-cli-releases.s3.us-west-2.amazonaws.com/ownstack-cli-go-linux-arm64-2026.12.27.1.tar.gz"
+      sha256 "988c406dbd7193b7fb8cada0e7b0dd26ce72e436705583409710d44f4d94e530"
     end
     on_intel do
-      url "https://ownstack-cli-releases.s3.us-west-2.amazonaws.com/ownstack-cli-go-linux-amd64-2026.12.26.2.tar.gz"
-      sha256 "eded62f975d8cc3de34d440b5ddd9f94480da53cd1d5777297a955b421e4891b"
+      url "https://ownstack-cli-releases.s3.us-west-2.amazonaws.com/ownstack-cli-go-linux-amd64-2026.12.27.1.tar.gz"
+      sha256 "f6c222611856ccf38b0bc70dd81537c002b12666f2cadfeeda528ca6a544766e"
     end
   end
 
